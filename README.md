@@ -15,6 +15,7 @@ dependencies).
 | Mouse + Left click / `Space` | Aim & fire |
 | `Q` | Dash (2.5s recharge) |
 | `R` | Reload (Glock holds 20 rounds — you must press R yourself) |
+| `H` | Use a stored medkit (heals 1 heart) |
 | `ESC` | Pause |
 
 ## Gameplay
@@ -41,7 +42,7 @@ dependencies).
 - **Ammo is manual** — the Glock keeps an infinite reserve but never
   auto-reloads; when the 20-round magazine runs dry, press **R**.
 - **Weapon drops** (rare ones stay rare):
-  - **Heart Up** — restores one heart, up to the max
+  - **Medkit** — stored in your pack; press **H** to restore one heart
   - **Machine Gun** — 150 rounds of fast fire
   - **Shotgun** — 18 shells of pellet spread
   - **Freeze** — stops every monster for 5 seconds
@@ -53,6 +54,12 @@ dependencies).
   bombing a bomb zombie clears the zombies around it. The **codex** unlocks
   entries as you encounter monsters, and stats (best wave, runs, kills) are
   saved locally.
+
+## Custom game
+
+Press **CUSTOM** (bottom right) for a no-waves sandbox: spawn any monster from
+the left bar and take any drop from the right bar. Kills there don’t count
+toward your stats.
 
 ## How to run
 
