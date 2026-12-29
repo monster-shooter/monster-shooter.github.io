@@ -15,7 +15,7 @@ dependencies).
 | Mouse + Left click / `Space` | Aim & fire |
 | `Q` | Dash (2.5s recharge) |
 | `R` | Reload (Glock holds 20 rounds — you must press R yourself) |
-| `H` | Use a stored medkit (heals 1 heart) |
+| `H` | Use a stored medkit (heals 1 heart, cures poison) |
 | `ESC` | Pause |
 
 ## Gameplay
@@ -40,9 +40,11 @@ dependencies).
   you) it kills every nearby zombie in its blast radius, damages bosses, can
   chain-react into other bomb zombies, and costs you 1 heart if you are close.
 - **Ammo is manual** — the Glock keeps an infinite reserve but never
-  auto-reloads; when the 20-round magazine runs dry, press **R**.
+  auto-reloads; when the 20-round magazine finishes, press **R**.
 - **Weapon drops** (rare ones stay rare):
-  - **Medkit** — stored in your pack; press **H** to restore one heart
+  - **Medkit** — collected into your pack instead of healing on the spot. It
+    stays there (the HUD under your hearts shows how many you carry) until
+    you press **H**, which uses one to restore 1 heart and cure poison
   - **Machine Gun** — 150 rounds of fast fire
   - **Shotgun** — 18 shells of pellet spread
   - **Freeze** — stops every monster for 5 seconds
@@ -55,33 +57,10 @@ dependencies).
   entries as you encounter monsters, and stats (best wave, runs, kills) are
   saved locally.
 
-## Custom game
+## How to play
 
-Press **CUSTOM** (bottom right) for a no-waves sandbox: spawn any monster from
-the left bar and take any drop from the right bar. Kills there don’t count
-toward your stats.
+Open `monster-shooter.github.io` in any  browser. No server required. Or download the .zip from the green button (which says <> Code), extract all, and open index.html to play offline.
 
-## How to run
-
-Open `index.html` in any modern browser — that's it. No server required.
-
-## How to publish (GitHub Pages)
-
-The folder `monster-shooter.github.io` **is** the site:
-
-1. Create a GitHub repository named exactly `monster-shooter.github.io`.
-2. Push everything in this folder to the `main` branch:
-   ```
-   git init
-   git add .
-   git commit -m "Monster Shooter"
-   git branch -M main
-   git remote add origin https://github.com/<your-user>/monster-shooter.github.io.git
-   git push -u origin main
-   ```
-3. On GitHub: **Settings → Pages → Source: Deploy from a branch →
-   `main` / `/ (root)** → Save.
-4. The game goes live at `https://<your-user>.monster-shooter.github.io`.
 
 ## Files
 
